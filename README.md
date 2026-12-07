@@ -1,1 +1,1 @@
-# Satzung des FSI Tübingen e.V.
+# Satzung des FSI Tübingen n.e.V.
